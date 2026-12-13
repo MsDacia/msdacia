@@ -66,12 +66,12 @@
 		"vue-tsc": "3.3.9"
 	},
 	"overrides": {
-		"dompurify": "3.4.17",
+		"dompurify": "3.5.1",
 		"@typescript-eslint/typescript-estree": {
-			"minimatch": "11.0.8"
+			"minimatch": "11.0.10"
 		},
 		"editorconfig": {
-			"minimatch": "11.0.8"
+			"minimatch": "11.0.10"
 		},
 		"js-beautify": {
 			"glob": "14.0.6"
