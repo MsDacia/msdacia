@@ -28,7 +28,7 @@
 		"type-check": "vue-tsc --build"
 	},
 	"dependencies": {
-		"ui-components": "npm:@davidanddacia/ui-components@0.1.46"
+		"ui-components": "npm:@davidanddacia/ui-components@0.1.70"
 	},
 	"devDependencies": {
 		"@cspell/eslint-plugin": "10.0.1",
