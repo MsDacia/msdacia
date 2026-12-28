@@ -98,7 +98,7 @@ const content = ref(contentData)
 				}
 
 				:deep(.ui-card__header) {
-					margin: 0 0 $size-16 0;
+					margin: 0 0 $size-16;
 					padding: 0;
 
 					[data-ui-role='title'] {
@@ -121,8 +121,8 @@ const content = ref(contentData)
 
 					:deep(a) {
 						color: var(--color-text-secondary);
-						text-decoration: none;
 						font-weight: $weight-medium;
+						text-decoration: none;
 
 						&:hover {
 							color: #369870;

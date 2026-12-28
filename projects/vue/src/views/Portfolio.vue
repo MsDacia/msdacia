@@ -336,8 +336,8 @@ const closeProjectModal = () => {
 
 		.stat-item {
 			background: var(--color-background);
-			border-radius: $size-12;
 			border: 1px solid var(--color-border);
+			border-radius: $size-12;
 			box-shadow: 0 $size-2 $size-10 rgba(0, 0, 0, 0.05);
 			padding: $size-16;
 
@@ -389,9 +389,9 @@ const closeProjectModal = () => {
 
 			.search-input {
 				background: var(--color-background);
-				color: var(--color-text);
-				border-radius: $size-8;
 				border: $size-2 solid var(--color-border);
+				border-radius: $size-8;
+				color: var(--color-text);
 				font-size: $size-16;
 				padding: $size-12 $size-16 $size-12 $size-40;
 				transition: border-color 0.3s ease;
@@ -426,8 +426,8 @@ const closeProjectModal = () => {
 
 			.view-button {
 				background: var(--color-background);
-				border-radius: $size-8;
 				border: $size-2 solid var(--color-border);
+				border-radius: $size-8;
 				color: var(--color-text);
 				cursor: pointer;
 				font-size: 0.9rem;
@@ -463,8 +463,8 @@ const closeProjectModal = () => {
 
 			.filter-tag {
 				background: var(--color-background);
-				border-radius: 20px;
 				border: 1px solid var(--color-border);
+				border-radius: 20px;
 				color: var(--color-text);
 				cursor: pointer;
 				font-size: 0.9rem;
@@ -538,8 +538,8 @@ const closeProjectModal = () => {
 
 	.clear-filters {
 		background: #dc3545;
-		border-radius: 6px;
 		border: none;
+		border-radius: 6px;
 		color: var(--color-text);
 		cursor: pointer;
 		font-size: 0.9rem;

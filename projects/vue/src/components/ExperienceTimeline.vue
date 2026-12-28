@@ -180,8 +180,8 @@ defineExpose({
 
 		.timeline-marker {
 			background: var(--color-text-secondary);
-			border-radius: 50%;
 			border: $size-4 solid var(--color-border);
+			border-radius: 50%;
 			box-shadow: 0 $size-2 $size-10 rgba(66, 184, 131, 0.3);
 			height: $size-24;
 			left: $size-18;
@@ -218,7 +218,7 @@ defineExpose({
 					font-size: 1.3rem;
 					font-weight: $weight-semibold;
 					line-height: 1.3;
-					margin: 0 0 $size-8 0;
+					margin: 0 0 $size-8;
 				}
 
 				.company-info {
@@ -261,7 +261,7 @@ defineExpose({
 					color: var(--color-heading);
 					font-size: $size-16;
 					font-weight: $weight-semibold;
-					margin: 0 0 $size-16 0;
+					margin: 0 0 $size-16;
 				}
 
 				.responsibility-group {
@@ -275,7 +275,7 @@ defineExpose({
 						color: var(--color-text-secondary);
 						font-size: 0.95rem;
 						font-weight: $weight-semibold;
-						margin: 0 0 $size-4 0;
+						margin: 0 0 $size-4;
 					}
 				}
 

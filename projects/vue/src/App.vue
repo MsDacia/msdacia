@@ -17,9 +17,9 @@ import SiteHeader from './components/SiteHeader.vue'
 
 <style lang="scss">
 #app {
+	color: var(--color-text);
 	-moz-osx-font-smoothing: grayscale;
 	-webkit-font-smoothing: antialiased;
-	color: var(--color-text);
 }
 
 main {

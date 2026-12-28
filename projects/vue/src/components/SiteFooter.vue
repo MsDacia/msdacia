@@ -123,8 +123,8 @@ footer {
 	}
 
 	#copyright {
-		font-size: 0.9rem;
 		color: var(--color-text);
+		font-size: 0.9rem;
 		margin: 0;
 
 		@include max-width(tablet) {
