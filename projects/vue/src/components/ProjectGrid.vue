@@ -277,7 +277,7 @@ const handleImageLoad = (projectId: number) => {
 					font-size: 1.2rem;
 					font-weight: $weight-semibold;
 					line-height: 1.3;
-					margin: 0 0 $size-8 0;
+					margin: 0 0 $size-8;
 				}
 
 				.project-client {

@@ -146,7 +146,7 @@ defineExpose({
 			color: var(--color-text);
 			font-size: $size-16;
 			font-style: italic;
-			margin: 0 0 $size-16 0;
+			margin: 0 0 $size-16;
 		}
 
 		.resume-contact {
@@ -184,7 +184,7 @@ defineExpose({
 		}
 
 		:deep(.ui-card__header) {
-			margin: 0 0 $size-16 0;
+			margin: 0 0 $size-16;
 			padding: 0;
 
 			[data-ui-role='title'] {
@@ -229,7 +229,7 @@ defineExpose({
 				color: var(--color-text-secondary);
 				font-size: 1.1rem;
 				font-weight: $weight-semibold;
-				margin: 0 0 $size-8 0;
+				margin: 0 0 $size-8;
 			}
 		}
 	}
@@ -239,7 +239,7 @@ defineExpose({
 			color: var(--color-text);
 			font-size: 1.1rem;
 			font-weight: $weight-semibold;
-			margin: 0 0 $size-8 0;
+			margin: 0 0 $size-8;
 		}
 
 		.education-meta {

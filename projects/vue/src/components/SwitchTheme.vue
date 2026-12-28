@@ -184,8 +184,8 @@ if (typeof document !== 'undefined') {
 		.menu-trigger {
 			align-items: center;
 			background: var(--bg-surface);
-			border-radius: $size-8;
 			border: $size-2 solid var(--border-color);
+			border-radius: $size-8;
 			box-shadow: 0 $size-2 $size-8 var(--shadow-color);
 			color: var(--text-primary);
 			cursor: pointer;
@@ -214,8 +214,8 @@ if (typeof document !== 'undefined') {
 		.menu-options {
 			animation: menuSlideIn 0.2s ease-out;
 			background: var(--bg-surface);
-			border-radius: $size-12;
 			border: $size-2 solid var(--border-color);
+			border-radius: $size-12;
 			box-shadow: 0 $size-8 $size-32 var(--shadow-color);
 			left: 0;
 			min-width: 160px;
